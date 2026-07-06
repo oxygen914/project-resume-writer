@@ -1,0 +1,4 @@
+interface:
+  display_name: "Project Resume Writer"
+  short_description: "Write resume-ready project experience from code and work notes"
+  default_prompt: "Use $project-resume-writer to turn my project directory and work notes into resume-ready project experience."

@@ -1,0 +1,75 @@
+# Resume Style Rules
+
+Use this file before producing final resume-ready wording. These rules control the shape of the final deliverable, not the project analysis.
+
+## Direct Resume Shape
+
+For a concise resume entry, prefer:
+
+```markdown
+**{项目名称}｜{技术栈}｜{角色/时间，如已提供}**
+一句话概述：用 25-50 个中文字符说明项目解决的问题或建设的能力。
+
+- Bullet 1
+- Bullet 2
+- Bullet 3
+```
+
+If role, time, or technology stack is unknown, omit that field instead of inventing it.
+
+## Bullet Constraints
+
+- Each project should usually have 2-4 bullets.
+- Each bullet should usually be 35-90 Chinese characters.
+- Each bullet should express one main contribution; do not pack unrelated modules into one sentence.
+- Do not use first-person wording such as "我" or "本人".
+- Avoid starting several bullets in the same project with the same verb.
+- Tie every technology stack mention to a concrete action, module, mechanism, or result.
+- Use `[待补充具体数据]` for unconfirmed metrics; never invent percentages, traffic scale, launch scope, or business impact.
+- Keep placeholders in the final resume entry only when they help the user fill real missing data. Put broader uncertainty in "需确认/可量化补充" or "表达风险提醒".
+
+## Preferred Verbs
+
+Prefer concrete, defensible verbs:
+
+- 负责
+- 参与
+- 围绕
+- 设计
+- 实现
+- 优化
+- 抽象
+- 封装
+- 接入
+- 补充
+- 拆分
+- 重构
+- 验证
+- 沉淀
+- 支持
+
+Use "主导", "独立负责", "从 0 到 1", "上线", "高并发", or "海量数据" only when the user explicitly provides evidence.
+
+## One-Sentence Summary Rules
+
+- Focus on the project's problem, system capability, or role-relevant value.
+- Keep it factual; do not write marketing copy.
+- Avoid turning the summary into a personal contribution claim unless the user provided ownership evidence.
+
+Good:
+
+- 面向异步任务执行场景，建设任务编排、状态追踪和失败恢复能力。
+
+Weak:
+
+- 本项目是一个功能强大的智能平台，极大提升业务效率。
+
+## Final Polish Checklist
+
+Before final output, check:
+
+- Does the entry read like a resume, not a README?
+- Can each bullet support an interview follow-up?
+- Are contribution boundaries clear?
+- Are metrics sourced or explicitly marked as placeholders?
+- Is any sensitive internal name, URL, token, account, or customer name removed?
