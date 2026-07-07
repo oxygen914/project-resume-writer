@@ -24,13 +24,21 @@ description: |
    - 如果用户已说明目标岗位方向，直接使用。
    - 如果用户未说明，先问：`这段项目经历希望侧重哪类岗位？例如后端工程师、AI Agent 工程师、算法工程师、云原生工程师、平台开发工程师、数据工程师、产品经理，或其他你指定的方向。`
    - 未确认岗位方向时，不要生成最终简历版本。
-2. 写简历前必须读取规则文件。
-   - 先读 `references/resume_quality_rules.md`。
-   - 再读 `references/role_focus_map.md`，按 `{目标岗位方向}` 选择表达重点。
-   - 再读 `references/project_signal_patterns.md`，从代码和文档里找简历信号。
-   - 写 bullet 前读 `references/resume_bullet_patterns.md` 和 `references/weak_vs_strong_bullets.md`。
-   - 写最终简历版本前读 `references/resume_style_rules.md`，控制投递稿格式、长度、措辞和量化占位。
-   - 最终输出前读 `references/resume_risk_rules.md` 做风险检查。
+2. 按场景渐进读取规则文件。
+   - **核心必读**（每次都读）：
+     - `references/resume_quality_rules.md`：判断 bullet 是否高质量。
+     - `references/resume_risk_rules.md`：避免编造指标、过度归因、泄露隐私。
+   - **分析项目代码时读取**：
+     - `references/project_signal_patterns.md`：从代码和文档里找简历信号。
+   - **有目标岗位方向时读取**：
+     - `references/role_focus_map.md`：按 `{目标岗位方向}` 选择表达重点。
+   - **草拟 bullet 时读取**：
+     - `references/resume_bullet_patterns.md`：检查 bullet 结构要素。
+     - `references/resume_style_rules.md`：控制投递稿格式、长度、措辞和量化占位。
+   - **改写已有弱句时读取**：
+     - `references/weak_vs_strong_bullets.md`：参考反例和改法。
+   - **需要整体导航时读取**：
+     - `references/project-resume-guide.md`：仅作为短导航摘要。
 3. 读取和分析项目材料。
    - 项目目录存在时，优先用 `rg --files` 查看结构。
    - 优先读取 README、docs、design、接口文档、关键配置、依赖文件、服务入口、API/CLI 入口、测试文件、部署文件。

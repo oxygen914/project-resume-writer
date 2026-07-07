@@ -1,0 +1,77 @@
+<svg width="900" height="220" viewBox="0 0 900 220" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="title desc">
+  <title id="title">Project Resume Writer</title>
+  <desc id="desc">A clean rendered title image for the Project Resume Writer skill, which turns project code into resume-ready experience.</desc>
+  <style>
+    .title {
+      font-family: ui-sans-serif, -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif;
+      font-size: 70px;
+      font-weight: 760;
+      letter-spacing: 0;
+      fill: #111827;
+    }
+    .sub {
+      font-family: ui-sans-serif, -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif;
+      font-size: 22px;
+      font-weight: 500;
+      letter-spacing: 0.5px;
+      fill: #6b7280;
+    }
+    .accent {
+      fill: #2563eb;
+    }
+    .muted {
+      stroke: #d1d5db;
+    }
+    @media (prefers-color-scheme: dark) {
+      .title {
+        fill: #f8fafc;
+      }
+      .sub {
+        fill: #94a3b8;
+      }
+      .accent {
+        fill: #38bdf8;
+      }
+      .muted {
+        stroke: #334155;
+      }
+    }
+  </style>
+  <rect x="1" y="1" width="898" height="218" rx="28" stroke="url(#border)" stroke-width="2"/>
+
+  <!-- resume sheet icon, left -->
+  <g transform="translate(132,76)">
+    <rect x="0" y="0" width="56" height="70" rx="7" fill="#ffffff" stroke="url(#border)" stroke-width="2"/>
+    <line x1="12" y1="18" x2="44" y2="18" stroke="#cbd5e1" stroke-width="4" stroke-linecap="round"/>
+    <line x1="12" y1="32" x2="44" y2="32" stroke="#cbd5e1" stroke-width="4" stroke-linecap="round"/>
+    <line x1="12" y1="46" x2="34" y2="46" stroke="#cbd5e1" stroke-width="4" stroke-linecap="round"/>
+    <circle class="accent" cx="44" cy="58" r="7" fill="#2563eb"/>
+    <path d="M40.6 58l2.4 2.4 4.2-4.6" stroke="#ffffff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+  </g>
+
+  <!-- code brackets, right -->
+  <g transform="translate(696,86)" stroke="url(#underline)" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" fill="none">
+    <path d="M14 4 L0 22 L14 40"/>
+    <path d="M46 4 L60 22 L46 40"/>
+    <line x1="34" y1="6" x2="26" y2="38" stroke-width="4"/>
+  </g>
+
+  <text class="title" x="466" y="112" text-anchor="middle">Project Resume Writer</text>
+  <text class="sub" x="466" y="146" text-anchor="middle">代码 → 简历项目经历</text>
+
+  <path class="muted" d="M176 176H724" stroke-width="2" stroke-linecap="round"/>
+  <path d="M318 176H582" stroke="url(#underline)" stroke-width="6" stroke-linecap="round"/>
+
+  <defs>
+    <linearGradient id="border" x1="86" y1="32" x2="814" y2="188" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#60a5fa" stop-opacity="0.75"/>
+      <stop offset="0.5" stop-color="#34d399" stop-opacity="0.45"/>
+      <stop offset="1" stop-color="#818cf8" stop-opacity="0.75"/>
+    </linearGradient>
+    <linearGradient id="underline" x1="176" y1="176" x2="724" y2="176" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#2563eb"/>
+      <stop offset="0.55" stop-color="#14b8a6"/>
+      <stop offset="1" stop-color="#7c3aed"/>
+    </linearGradient>
+  </defs>
+</svg>
