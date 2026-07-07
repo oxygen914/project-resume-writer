@@ -1,77 +1,88 @@
 <svg width="900" height="220" viewBox="0 0 900 220" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="title desc">
   <title id="title">Project Resume Writer</title>
-  <desc id="desc">A clean rendered title image for the Project Resume Writer skill, which turns project code into resume-ready experience.</desc>
+  <desc id="desc">Editorial title image for the Project Resume Writer skill — turns project code into resume-ready experience. Warm paper-and-stamp aesthetic.</desc>
   <style>
-    .title {
-      font-family: ui-sans-serif, -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif;
-      font-size: 70px;
-      font-weight: 760;
-      letter-spacing: 0;
-      fill: #111827;
-    }
-    .sub {
-      font-family: ui-sans-serif, -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif;
-      font-size: 22px;
-      font-weight: 500;
-      letter-spacing: 0.5px;
-      fill: #6b7280;
-    }
-    .accent {
-      fill: #2563eb;
-    }
-    .muted {
-      stroke: #d1d5db;
-    }
+    .title { font-family: Georgia, "Times New Roman", "Songti SC", serif; font-size: 64px; font-weight: 700; letter-spacing: -0.5px; fill: #3f2d1e; }
+    .sub   { font-family: Georgia, "Times New Roman", "Songti SC", serif; font-size: 21px; font-style: italic; fill: #9a6b3f; }
+    .mono  { font-family: ui-monospace, "SF Mono", Menlo, Consolas, monospace; }
     @media (prefers-color-scheme: dark) {
-      .title {
-        fill: #f8fafc;
-      }
-      .sub {
-        fill: #94a3b8;
-      }
-      .accent {
-        fill: #38bdf8;
-      }
-      .muted {
-        stroke: #334155;
-      }
+      .title { fill: #f5ece0; }
+      .sub   { fill: #d8a86a; }
+      .paper { fill: #2a2118; stroke: #4a3a28; }
+      .rule  { stroke: #5a4633; }
+      .code  { fill: #e8b878; }
+      .stamp-ring { stroke: #e8a87c; }
+      .stamp-txt  { fill: #e8a87c; }
     }
   </style>
-  <rect x="1" y="1" width="898" height="218" rx="28" stroke="url(#border)" stroke-width="2"/>
 
-  <!-- resume sheet icon, left -->
-  <g transform="translate(132,76)">
-    <rect x="0" y="0" width="56" height="70" rx="7" fill="#ffffff" stroke="url(#border)" stroke-width="2"/>
-    <line x1="12" y1="18" x2="44" y2="18" stroke="#cbd5e1" stroke-width="4" stroke-linecap="round"/>
-    <line x1="12" y1="32" x2="44" y2="32" stroke="#cbd5e1" stroke-width="4" stroke-linecap="round"/>
-    <line x1="12" y1="46" x2="34" y2="46" stroke="#cbd5e1" stroke-width="4" stroke-linecap="round"/>
-    <circle class="accent" cx="44" cy="58" r="7" fill="#2563eb"/>
-    <path d="M40.6 58l2.4 2.4 4.2-4.6" stroke="#ffffff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+  <!-- warm cream backdrop with a soft tint block -->
+  <rect width="900" height="220" fill="#fbf6ec"/>
+  <rect x="0" y="0" width="900" height="220" fill="url(#warmtint)" opacity="0.5"/>
+  <rect x="3" y="3" width="894" height="214" fill="none" stroke="#e3d0b0" stroke-width="2" rx="2"/>
+
+  <!-- left: tilted resume sheet with bullets -->
+  <g transform="translate(118,46) rotate(-7)">
+    <rect class="paper" x="0" y="0" width="92" height="124" rx="3" fill="#ffffff" stroke="#d8c4a0" stroke-width="1.5"/>
+    <!-- header bar -->
+    <rect x="0" y="0" width="92" height="20" fill="#b87333" rx="3"/>
+    <rect x="0" y="17" width="92" height="6" fill="#b87333"/>
+    <text class="mono" x="46" y="15" text-anchor="middle" font-size="11" font-weight="700" fill="#fbf6ec">CV</text>
+    <!-- ruled lines + bullets -->
+    <g class="rule" stroke="#cbb78a" stroke-width="2" stroke-linecap="round">
+      <line x1="14" y1="38" x2="78" y2="38"/>
+      <line x1="14" y1="54" x2="78" y2="54"/>
+      <line x1="14" y1="70" x2="64" y2="70"/>
+      <line x1="14" y1="92" x2="78" y2="92"/>
+      <line x1="14" y1="108" x2="58" y2="108"/>
+    </g>
+    <g fill="#b87333">
+      <circle cx="10" cy="38" r="2.4"/>
+      <circle cx="10" cy="54" r="2.4"/>
+      <circle cx="10" cy="92" r="2.4"/>
+    </g>
   </g>
 
-  <!-- code brackets, right -->
-  <g transform="translate(696,86)" stroke="url(#underline)" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" fill="none">
-    <path d="M14 4 L0 22 L14 40"/>
-    <path d="M46 4 L60 22 L46 40"/>
-    <line x1="34" y1="6" x2="26" y2="38" stroke-width="4"/>
+  <!-- center: arrow -->
+  <g transform="translate(330,108)">
+    <line x1="0" y1="0" x2="60" y2="0" stroke="#b87333" stroke-width="3" stroke-linecap="round"/>
+    <path d="M60 0 L48 -9 M60 0 L48 9" stroke="#b87333" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
   </g>
 
-  <text class="title" x="466" y="112" text-anchor="middle">Project Resume Writer</text>
-  <text class="sub" x="466" y="146" text-anchor="middle">代码 → 简历项目经历</text>
+  <!-- right: code snippet card -->
+  <g transform="translate(470,52) rotate(4)">
+    <rect x="0" y="0" width="150" height="116" rx="6" fill="#2d2218" stroke="#4a3a28" stroke-width="1.5"/>
+    <!-- window dots -->
+    <circle cx="14" cy="14" r="3" fill="#e07a5f"/>
+    <circle cx="26" cy="14" r="3" fill="#e8b878"/>
+    <circle cx="38" cy="14" r="3" fill="#81b29a"/>
+    <g class="mono code" font-size="11" fill="#e8b878">
+      <text x="12" y="40">// project</text>
+      <text x="12" y="58" fill="#81b29a">func</text>
+      <text x="40" y="58" fill="#e8b878">optimize()</text>
+      <text x="12" y="76" fill="#e07a5f">  +42%</text>
+      <text x="40" y="76" fill="#cdb78f">latency</text>
+      <text x="12" y="94" fill="#81b29a">return</text>
+      <text x="56" y="94" fill="#e07a5f">✓</text>
+    </g>
+  </g>
 
-  <path class="muted" d="M176 176H724" stroke-width="2" stroke-linecap="round"/>
-  <path d="M318 176H582" stroke="url(#underline)" stroke-width="6" stroke-linecap="round"/>
+  <!-- round APPROVED-style stamp -->
+  <g transform="translate(640,110) rotate(-12)">
+    <circle class="stamp-ring" cx="0" cy="0" r="42" fill="none" stroke="#c1462b" stroke-width="3"/>
+    <circle cx="0" cy="0" r="34" fill="none" stroke="#c1462b" stroke-width="1.5"/>
+    <text class="mono stamp-txt" x="0" y="-8" text-anchor="middle" font-size="12" font-weight="700" fill="#c1462b">RESUME</text>
+    <text class="mono stamp-txt" x="0" y="10" text-anchor="middle" font-size="12" font-weight="700" fill="#c1462b">READY</text>
+    <line x1="-26" y1="0" x2="26" y2="0" stroke="#c1462b" stroke-width="1"/>
+  </g>
+
+  <text class="title" x="450" y="190" text-anchor="middle">Project Resume Writer</text>
+  <text class="sub"   x="450" y="212" text-anchor="middle">代码 → 简历项目经历</text>
 
   <defs>
-    <linearGradient id="border" x1="86" y1="32" x2="814" y2="188" gradientUnits="userSpaceOnUse">
-      <stop stop-color="#60a5fa" stop-opacity="0.75"/>
-      <stop offset="0.5" stop-color="#34d399" stop-opacity="0.45"/>
-      <stop offset="1" stop-color="#818cf8" stop-opacity="0.75"/>
-    </linearGradient>
-    <linearGradient id="underline" x1="176" y1="176" x2="724" y2="176" gradientUnits="userSpaceOnUse">
-      <stop stop-color="#2563eb"/>
-      <stop offset="0.55" stop-color="#14b8a6"/>
-      <stop offset="1" stop-color="#7c3aed"/>
+    <linearGradient id="warmtint" x1="0" y1="0" x2="1" y2="1">
+      <stop stop-color="#f3e2c0" stop-opacity="0.6"/>
+      <stop offset="1" stop-color="#e7c9a0" stop-opacity="0.2"/>
     </linearGradient>
   </defs>
 </svg>
