@@ -1,7 +1,7 @@
 ---
 name: project-resume-writer
 description: |
-  Optimize and generate resume-ready Chinese project experience from project directories, source code, README/design/API docs, configuration files, user work notes, internships, papers, open-source contributions, platform work, feature development, performance optimization, or other career context. Use when the user asks to write, polish, restructure, tailor, evaluate, or extract high-quality resume project descriptions, resume bullets, project experience, interview talking points, or role-focused experience. Also use for Chinese requests about 简历, 项目经历, 实习经历, 项目亮点, 个人贡献, 投递版, 校招/社招项目描述, 面试追问, or 简历润色 while avoiding README-style summaries, weak bullets, unverifiable claims, fabricated metrics, and overclaiming.
+  Optimize, quantify, and generate resume-ready Chinese project experience from project directories, source code, README/design/API docs, configuration files, user work notes, internships, papers, open-source contributions, platform work, feature development, performance optimization, or other career context. Use when the user asks to write, polish, restructure, tailor, evaluate, quantify, data-enhance, or extract high-quality resume project descriptions, resume bullets, project experience, or role-focused experience. Also use for Chinese requests about 简历, 项目经历, 实习经历, 项目亮点, 个人贡献, 投递版, 校招/社招项目描述, 简历量化, 数据化表达, 可核证指标, or 简历润色 while avoiding README-style summaries, weak bullets, unverifiable claims, fabricated metrics, and overclaiming.
 ---
 
 # Project Resume Writer
@@ -35,6 +35,8 @@ description: |
    - **草拟 bullet 时读取**：
      - `references/resume_bullet_patterns.md`：检查 bullet 结构要素。
      - `references/resume_style_rules.md`：控制投递稿格式、长度、措辞和量化占位。
+   - **用户要求量化、项目材料含指标，或关键结果缺少数字时读取**：
+     - `references/resume_quantification_rules.md`：提取可核证数字，并处理占位符、AI 估算候选和用户确认。
    - **改写已有弱句时读取**：
      - `references/weak_vs_strong_bullets.md`：参考反例和改法。
    - **需要整体导航时读取**：
@@ -48,6 +50,7 @@ description: |
    - 识别项目背景和目标、核心业务或技术问题、主要模块、技术栈、工程难点、可写入简历的技术亮点。
    - 对每个候选技术点判断：是否有代码实现、是否贴合目标岗位、是否能写成用户贡献、是否能支撑面试追问、是否需要用户确认。
    - 证据来源尽量记录到文件路径、模块名、函数名、配置项或用户原话；只有宽泛证据时标注为 `inferred` 或待确认。
+   - 主动寻找可核证量化：线上指标、基准测试、实测结果、覆盖范围和代码可验证计数；每个数字同时记录证据与归属边界。
    - 先输出“项目简历价值判断”，再写简历 bullet。
 5. 结合用户实际工作内容。
    - 用户明确说明负责内容时，以用户说明为准。
@@ -58,7 +61,9 @@ description: |
    - 每个项目默认输出 2-4 条 bullet；每条 bullet 优先控制在 35-90 个中文字符。
    - 每条 bullet 必须经过质量检查：避免只罗列技术栈、只写完成某功能、只写参与项目、只写泛泛提升效率。
    - 避免使用“我”“本人”等第一人称；同一项目下 bullet 开头动词尽量不要重复。
-   - 缺少数据时写 `[待补充具体数据]`，不能编造百分比、用户规模、上线结果或业务收益。
+   - 优先使用已确认指标；缺少线上数据时，可使用与岗位价值直接相关的代码可核证数字，不为量化而堆砌文件数、代码行数或依赖数。
+   - 关键结果缺少数值时，与用户确认选择：保留 `[待补充具体数据]`，或生成明确标注为“AI 估算、待核验”的候选区间。
+   - AI 估算值只能用于讨论、追问和数据收集提示，不能作为事实写入“可直接投递”版本；只有用户确认其符合真实经历后才能转为正式指标。
 7. 输出最终结果。
    - 输出中文，除非用户要求其他语言。
    - 用户要求“直接给简历/投递版/简短版”时，优先输出“直接投递版”，并保留简短的需确认点和风险提醒。
@@ -136,10 +141,7 @@ description: |
 ## 六、可补充量化数据的位置
 - ...
 
-## 七、面试追问准备
-- ...
-
-## 八、表达风险提醒
+## 七、表达风险提醒
 - ...
 ```
 
@@ -153,6 +155,7 @@ description: |
 - 避免“赋能”“闭环”“体系化”“多维度”“显著提升”“大幅优化”等空泛或过强表达。
 - 不把普通 CRUD 包装成复杂系统设计。
 - 不把第三方 API 简单调用写成算法或 Agent 能力。
+- 不把 AI 估算、行业常见值或推测区间伪装成真实项目结果；投递稿中的每个数字必须可核证或经用户明确确认。
 - 不泄露内部域名、token、账号、客户名或未公开项目代号。
 
 ## Resources
@@ -163,5 +166,6 @@ description: |
 - Read `references/weak_vs_strong_bullets.md` before rewriting weak bullets.
 - Read `references/resume_bullet_patterns.md` when drafting or quality-checking bullet structures.
 - Read `references/resume_style_rules.md` before producing final resume-ready wording.
+- Read `references/resume_quantification_rules.md` when the user requests quantification, source materials contain metrics, or important results lack numbers.
 - Read `references/resume_risk_rules.md` before final output to avoid overclaiming.
 - Read `references/project-resume-guide.md` only as a short navigation summary if needed.
