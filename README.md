@@ -24,7 +24,7 @@
 - 针对目标岗位方向（后端、AI Agent、算法、云原生、数据、产品等）改写表达重点。
 - 生成可直接投递的简历版本，或给一份完整分析 + 多版本改写。
 - 审核已有简历 bullet 的风险：避免编造指标、过度归因、泄露隐私。
-- 准备面试追问点和回答提纲。
+- 从代码、测试和文档中提取可核证量化，并区分真实数据、代码计数与待核验估算。
 
 ## 核心工作流
 
@@ -134,7 +134,6 @@ Use $project-resume-writer to turn this project into resume-ready Chinese projec
 - 项目名称建议
 - 稳重正式版 + 工程表达版
 - 可补充量化数据的位置
-- 面试追问准备
 - 表达风险提醒
 
 ## 仓库结构
@@ -151,6 +150,7 @@ project-resume-writer/
 |   |-- project-resume-guide.md
 |   |-- project_signal_patterns.md
 |   |-- resume_bullet_patterns.md
+|   |-- resume_quantification_rules.md
 |   |-- resume_quality_rules.md
 |   |-- resume_risk_rules.md
 |   |-- resume_style_rules.md
@@ -173,6 +173,7 @@ project-resume-writer/
 - `references/role_focus_map.md`：岗位方向适配规则。
 - `references/project_signal_patterns.md`：代码和文档信号识别。
 - `references/resume_bullet_patterns.md`：bullet 结构和检查模板。
+- `references/resume_quantification_rules.md`：可核证量化、占位符和 AI 估算候选规则。
 - `references/weak_vs_strong_bullets.md`：弱句改写示例。
 - `references/resume_style_rules.md`：投递稿格式、长度和措辞规则。
 - `references/resume_risk_rules.md`：风险检查规则。

@@ -56,7 +56,8 @@ Best for algorithms, evaluation, and research projects.
 Quality check:
 
 - Are data, metrics, and methods named?
-- Are results provided by the user or left as `[待补充具体数据]`?
+- Are results evidence-backed, user-confirmed, or left as `[待补充具体数据]`?
+- If a number is AI-estimated, is it excluded from the direct-resume bullet and placed in a labeled review section?
 - Does the conclusion guide a real optimization decision?
 
 ## Pattern 5: Cautious Expression
@@ -81,4 +82,5 @@ Before final output, reject or rewrite bullets that:
 - Only describe project background.
 - Use "主导/独立负责/从 0 到 1/上线" without user confirmation.
 - Include metrics without source.
+- Present AI estimates or industry averages as project facts.
 - Cannot support an interview follow-up.

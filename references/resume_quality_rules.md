@@ -35,12 +35,20 @@ Do not use these as core resume bullets:
 - Every bullet should be defensible in an interview follow-up.
 - Prefer a specific small contribution over a vague large achievement.
 
+## Quantification Quality
+
+- Prefer evidence-backed outcome metrics, scale metrics, test results, and latency/throughput/cost measures.
+- When production metrics are unavailable, code-verifiable counts can show engineering scope if they are tied to role-relevant value.
+- Do not force numbers into every bullet. One meaningful, defensible number is stronger than several vanity counts.
+- AI estimates are brainstorming aids, not resume facts. Keep them outside direct-resume output until the user confirms them.
+- A quantified bullet should answer: what was measured, over what scope/time, from which source, and whether the number represents personal contribution or project capability.
+
 ## Practical Scoring
 
 Use this quick score for candidate bullets:
 
 | Score | Meaning |
 | --- | --- |
-| High | Has clear technical object, action, method, and value; aligns with target role; contribution boundary is clear. |
+| High | Has clear technical object, action, method, and value; aligns with target role; contribution boundary is clear; any numbers are evidence-backed. |
 | Medium | Has real technical content but lacks metric, method detail, or contribution boundary. Can be used with cautious wording. |
 | Low | Mostly project description, stack list, or unsupported claim. Do not emphasize. |

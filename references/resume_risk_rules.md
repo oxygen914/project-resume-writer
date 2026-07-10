@@ -46,6 +46,14 @@ If concrete data is missing, write:
 | Medium | Code supports capability but contribution boundary is unclear | Use cautious wording and add to "需要用户确认的信息". |
 | High | Claim requires metrics, production launch, award, or scale but no evidence exists | Do not write as fact; use `[待补充具体数据]` or risk reminder. |
 
+## Estimated Metric Boundary
+
+- If concrete metrics are missing, ask whether the user wants placeholders or an AI-estimated candidate range for review.
+- AI-estimated values must be labeled `AI 估算候选，禁止直接投递` and kept outside direct-resume bullets.
+- Never convert an estimate into a resume fact merely because it appears plausible or matches an industry average.
+- After the user confirms a value matches real monitoring, reports, or personal experience, treat it as `user-confirmed` and record the confirmation boundary.
+- If the user asks to insert invented metrics directly, refuse that part and offer placeholders, code-verifiable counts, or a clearly labeled estimate worksheet.
+
 ## Confidentiality
 
 Do not include:
@@ -61,3 +69,4 @@ Final output must include "表达风险提醒" with:
 - Which claims need confirmation.
 - Which metrics are placeholders.
 - Which wording should stay cautious.
+- Whether any AI estimate candidates remain unverified and excluded from the direct-resume version.

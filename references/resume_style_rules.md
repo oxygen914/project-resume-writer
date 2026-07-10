@@ -26,6 +26,8 @@ If role, time, or technology stack is unknown, omit that field instead of invent
 - Avoid starting several bullets in the same project with the same verb.
 - Tie every technology stack mention to a concrete action, module, mechanism, or result.
 - Use `[待补充具体数据]` for unconfirmed metrics; never invent percentages, traffic scale, launch scope, or business impact.
+- If the user chooses AI-assisted estimation, show candidate ranges only in `AI 估算候选（待核验，禁止直接投递）`; keep placeholders or non-numeric wording in the direct-resume entry until confirmation.
+- Prefer 1-2 meaningful quantified points per project. Do not force every bullet to contain a number.
 - Keep placeholders in the final resume entry only when they help the user fill real missing data. Put broader uncertainty in "需确认/可量化补充" or "表达风险提醒".
 
 ## Preferred Verbs
@@ -72,4 +74,5 @@ Before final output, check:
 - Can each bullet support an interview follow-up?
 - Are contribution boundaries clear?
 - Are metrics sourced or explicitly marked as placeholders?
+- Are all AI estimate candidates outside the direct-resume section?
 - Is any sensitive internal name, URL, token, account, or customer name removed?
