@@ -11,7 +11,10 @@ If the project contains these terms or implementations, analyze them further:
 - `retry` / `timeout` / `fallback` / `rate limit`
 - `cache` / `queue` / `batch` / `async`
 - `plugin` / `tool` / `adapter` / `connector`
+- `skill` / capability registry / prompt package / tool catalog
+- `sandbox` / isolation / quota / snapshot / runtime lifecycle
 - `state machine` / `status transition`
+- approval / policy / permission / allowlist / audit
 - `evaluation` / `benchmark` / `metrics`
 - `trace` / `log` / `monitor` / `observability`
 - Dockerfile / Kubernetes / serverless / CI/CD
@@ -19,7 +22,9 @@ If the project contains these terms or implementations, analyze them further:
 - config-driven workflow
 - compression / indexing / batching / profiling
 - RAG / retrieval / embedding / vector / rerank
-- prompt template / tool schema / agent memory
+- prompt template / tool schema / agent memory / context budget
+- MCP / function calling / model gateway / guardrail
+- Kubernetes controller / reconciler / operator / informer
 - ETL / ELT / stream / batch / data quality / lineage
 - component / hook / state / form validation / route guard
 - IaC / deploy / rollback / health check / alert
@@ -49,6 +54,7 @@ For every candidate technical point, judge:
 3. Can it be written as user contribution?
 4. Can it support an interview follow-up?
 5. Does it require user confirmation?
+6. Is it implemented and wired, or only declared/planned?
 
 ## Evidence Labels
 

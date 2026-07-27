@@ -64,7 +64,7 @@ Do not include:
 
 ## Final Risk Reminder
 
-Final output must include "表达风险提醒" with:
+Final output must include a risk section: use `表达风险提醒` for direct-resume mode and `当前验证状态与表达风险` for highlight-library mode. It should state:
 
 - Which claims need confirmation.
 - Which metrics are placeholders.
