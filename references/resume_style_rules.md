@@ -1,6 +1,8 @@
-# Resume Style Rules
+# Direct Resume Style Rules
 
-Use this file before producing final resume-ready wording. These rules control the shape of the final deliverable, not the project analysis.
+Use this file only when producing **直接简历项目写法**. These rules control the copy-ready resume shape, not the project analysis or the detailed highlight-library mode.
+
+Read `output_mode_rules.md` first to determine the user-selected or scale-recommended bullet count.
 
 ## Direct Resume Shape
 
@@ -19,7 +21,8 @@ If role, time, or technology stack is unknown, omit that field instead of invent
 
 ## Bullet Constraints
 
-- Each project should usually have 2-4 bullets.
+- Output the exact or approximate bullet count agreed with the user.
+- When the user delegates the decision, use the scale-based recommendation in `output_mode_rules.md`; a normal direct-resume entry will usually contain 2-6 bullets.
 - Each bullet should usually be 35-90 Chinese characters.
 - Each bullet should express one main contribution; do not pack unrelated modules into one sentence.
 - Do not use first-person wording such as "我" or "本人".
@@ -29,6 +32,10 @@ If role, time, or technology stack is unknown, omit that field instead of invent
 - If the user chooses AI-assisted estimation, show candidate ranges only in `AI 估算候选（待核验，禁止直接投递）`; keep placeholders or non-numeric wording in the direct-resume entry until confirmation.
 - Prefer 1-2 meaningful quantified points per project. Do not force every bullet to contain a number.
 - Keep placeholders in the final resume entry only when they help the user fill real missing data. Put broader uncertainty in "需确认/可量化补充" or "表达风险提醒".
+- If the requested count is too high for a one-page resume but enough evidence exists, label the output as a `候选 bullet 池` and identify the strongest 3-6 bullets for actual use.
+- If there is not enough distinct evidence for the promised count, do not create paraphrased duplicates; disclose the evidence ceiling and return fewer strong bullets.
+
+The 35-90 Chinese-character guidance does not apply to `项目亮点素材库`. Use `highlight_library_format.md` for that mode.
 
 ## Preferred Verbs
 
@@ -71,6 +78,7 @@ Weak:
 Before final output, check:
 
 - Does the entry read like a resume, not a README?
+- Does the number of main bullets match the agreed count or disclose why it cannot?
 - Can each bullet support an interview follow-up?
 - Are contribution boundaries clear?
 - Are metrics sourced or explicitly marked as placeholders?

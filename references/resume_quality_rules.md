@@ -1,8 +1,10 @@
 # Resume Quality Rules
 
-## High-Quality Technical Resume Bullets
+Use these rules to score candidate technical signals before routing them into either direct-resume wording or the detailed highlight library.
 
-A good project bullet usually includes at least two of these elements:
+## High-Quality Technical Signals
+
+A good candidate usually includes at least two of these elements:
 
 - **Technical object**: module, API, scheduler, executor, cache, retrieval pipeline, Agent workflow, DAG, task queue, evaluation script, adapter, connector, state machine.
 - **Technical action**: design, implement, refactor, optimize, abstract, package, integrate, evaluate, debug, govern, instrument, automate.
@@ -10,11 +12,16 @@ A good project bullet usually includes at least two of these elements:
 - **Method**: cache, async execution, retry, timeout, fallback, state machine, batch processing, configuration, plugin interface, context compression.
 - **Result**: support a capability, reduce manual configuration, improve maintainability, strengthen observability, make failures recoverable, make experiments comparable.
 
-Quality check: a bullet should answer at least one interview question naturally: "What did you build?", "Why was it hard?", "How did it work?", "How did you know it helped?"
+Quality check: a candidate should answer at least one interview question naturally: "What did you build?", "Why was it hard?", "How did it work?", "How did you know it helped?"
+
+Mode-specific standard:
+
+- **Direct resume**: compress the selected signal into one contribution-focused bullet without losing its mechanism or boundary.
+- **Highlight library**: expand the signal into problem, mechanism, engineering value, evidence, candidate wording, interview angles, and any uncertainty. Detail is useful only when each statement remains evidence-backed.
 
 ## Weak Bullet Signals
 
-Do not use these as core resume bullets:
+Do not use these as core resume bullets or numbered library highlights:
 
 - Only explains what the project is.
 - Only lists tech stack.
@@ -28,7 +35,8 @@ Do not use these as core resume bullets:
 
 ## Technical Resume Principles
 
-- A resume is a contribution statement, not a project manual.
+- A direct resume is a contribution statement, not a project manual.
+- A highlight library may be detailed, but it is an evidence inventory for later selection, not indiscriminate documentation of every feature.
 - Prefer "what problem I solved" over "what technology I used".
 - A tech stack is valuable only when tied to a concrete implementation action.
 - If metrics are missing, describe observable results but do not invent numbers.
@@ -45,10 +53,10 @@ Do not use these as core resume bullets:
 
 ## Practical Scoring
 
-Use this quick score for candidate bullets:
+Use this quick score for candidate signals:
 
 | Score | Meaning |
 | --- | --- |
-| High | Has clear technical object, action, method, and value; aligns with target role; contribution boundary is clear; any numbers are evidence-backed. |
-| Medium | Has real technical content but lacks metric, method detail, or contribution boundary. Can be used with cautious wording. |
+| High | Has clear technical object, action, method, and value; aligns with target role; implementation evidence is strong; contribution boundary is clear; any numbers are evidence-backed. |
+| Medium | Has real technical content but lacks metric, method detail, wiring evidence, or contribution boundary. Can be used with cautious wording or kept as a secondary library item. |
 | Low | Mostly project description, stack list, or unsupported claim. Do not emphasize. |

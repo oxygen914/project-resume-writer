@@ -27,7 +27,7 @@ Use this file when the user asks for quantified resume bullets, project material
 4. **代码可核证范围**：API 数、命令数、工具数、工作流节点数、支持协议/路由/模型数。
 5. **占位或估算候选**：前四类均缺失时再使用。
 
-真实结果指标优先于代码规模计数。一个项目通常保留 1-2 个最有岗位价值的量化点，不强制每条 bullet 都带数字。
+真实结果指标优先于代码规模计数。直接简历稿通常保留 1-2 个最有岗位价值的量化点，不强制每条 bullet 都带数字。项目亮点素材库可以列出更多待采集指标，但不能把未核验候选写成已实现结果。
 
 ## Workflow When Metrics Are Missing
 

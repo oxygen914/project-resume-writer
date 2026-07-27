@@ -1,4 +1,4 @@
 interface:
   display_name: "Project Resume Writer"
-  short_description: "Write resume-ready project experience from code and work notes"
-  default_prompt: "Use $project-resume-writer to turn my project directory and work notes into resume-ready project experience."
+  short_description: "Create resume entries or detailed project-highlight libraries"
+  default_prompt: "Use $project-resume-writer to analyze my project, recommend an item count, and let me choose between a copy-ready resume entry and a detailed project-highlight material library."

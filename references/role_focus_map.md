@@ -25,18 +25,25 @@ De-emphasize:
 - Simple API calls
 - CRUD without complex logic
 
-## AI Agent 工程师
+## AI 应用开发 / AI Agent 工程师
 
 Prioritize:
 
 - Agent workflow
+- Planner / Executor / Verifier or other responsibility separation
 - Tool calling
 - Tool selection
+- MCP, Skill, tool registry, and capability governance
 - Multi-step task execution
 - RAG
-- Memory and context management
+- Retrieval evaluation, reranking, and fallback
+- Memory, prompt, context, and token-budget management
 - DAG orchestration
 - Task planning
+- Sandbox isolation and safe code/tool execution
+- Human approval, permission boundaries, and guardrails
+- Model gateway, multi-model routing, and structured output
+- External system integration such as Kubernetes, databases, observability, or business APIs
 - Evaluation and tuning
 - Token cost optimization
 - TTFT / latency optimization
@@ -48,6 +55,7 @@ De-emphasize:
 - Single-turn QA
 - Only calling LLM APIs
 - Chatbot without task orchestration logic
+- Naming a Skill, Agent, RAG, or sandbox without explaining its actual mechanism
 
 ## 云原生 / FaaS 工程师
 
